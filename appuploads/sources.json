@@ -7,11 +7,11 @@
   "dynamicUrls": [
     "https://kerybotu.github.io/appuploads/dynamic_core.json"
   ],
-  "dvversion": "2.0.5",
+  "dvversion": "2.1.0",
   "dvapkurl": [
-    "https://kerybotu.github.io/appuploads/DerpiViewer_v2.0.5.apk",
-    "https://download.495666.xyz/DerpiViewer/DerpiViewer_v2.0.5.apk",
-    "https://download.495648.xyz/DerpiViewer/DerpiViewer_v2.0.5.apk"
+    "https://kerybotu.github.io/appuploads/DerpiViewer_v2.1.0.apk",
+    "https://download.495666.xyz/DerpiViewer/DerpiViewer_v2.1.0.apk",
+    "https://download.495648.xyz/DerpiViewer/DerpiViewer_v2.1.0.apk"
   ],
   "dmversion": "2.3.4",
   "dmapkurl": [
@@ -20,23 +20,22 @@
     "https://download.495648.xyz/DerpibooruMoblie/DerpibooruMoblie_v2.3.4.apk"
   ],
   "dvmessage": [
-    "DerpiViewere v2.0.5 更新日志",
-    "• 适配横屏操作逻辑",
-    "• 增加历史记录功能",
-    "• 图片详情页布局重构",
-    "• 图片详情页内容解析修复",
-    "• 优化网络节点测速与连接策略并增加独立测速间隔设置",
-    "• 修复一些渲染问题",
-    "• 全局自适应布局重构",
-    "• 修复主页切换横竖屏后会重新加载界面的问题",
-    "• 修复主页取消下载后菜单图标未恢复的问题",
-    "• 修复必须等首页加载结束菜单才切换新UI的问题",
-    "• 实现 Liquid Glass 性能回退材质",
-    "• 修复页面元素错位遗留缺陷",
-    "• 修复上传者信息页旧UI遗留缺陷",
-    "• 修复部分设备渲染问题",
-    "• 修复暗色模式下下拉栏为黑色的问题",
-    "• 新增图片爱心点击会变实心"
+    "DerpiViewer v2.1.0 更新日志",
+    "• 接入图片互动功能，实现图片详细页的顶、踩、收藏的服务端操作",
+    "• 迷你信息栏补充统计数据",
+    "• 解决剧透遮罩会阻挡操作的问题",
+    "• 解决图片详细页到的翻译按钮无法点击的问题",
+    "• 接入登录 Cookie 持久化机制",
+    "• 增加登录凭据加密导入与导出功能",
+    "• 优化网页登录界面的顶部避让与登录成功检测",
+    "• 修复部分设备Android更新模块 TLS 证书验证失败",
+    "• 新增图片详情页快捷屏蔽标签",
+    "• 统一登录界面与搜索过滤器界面的 Anubis 验证环境",
+    "• 补齐图片互动操作的诊断日志与错误分类",
+    "• 在 Cookie 状态管理中添加「验证 Cookie 有效性」功能",
+    "• 修复首次搜索过滤器未初始化及登录状态切换后的过滤器不一致问题",
+    "• 修复图片详细页图片信息显示错乱问题",
+    "• 新增图片详细页大卡片调整高度功能"
   ],
   "dmmessage": [
     "DerpibooruMoblie v2.3.4 更新日志",
