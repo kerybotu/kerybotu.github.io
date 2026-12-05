@@ -7,11 +7,11 @@
   "dynamicUrls": [
     "https://kerybotu.github.io/appuploads/dynamic_core.json"
   ],
-  "dvversion": "2.1.0",
+  "dvversion": "2.1.2",
   "dvapkurl": [
-    "https://kerybotu.github.io/appuploads/DerpiViewer_v2.1.0.apk",
-    "https://download.495666.xyz/DerpiViewer/DerpiViewer_v2.1.0.apk",
-    "https://download.495648.xyz/DerpiViewer/DerpiViewer_v2.1.0.apk"
+    "https://kerybotu.github.io/appuploads/DerpiViewer_v2.1.2.apk",
+    "https://download.495666.xyz/DerpiViewer/DerpiViewer_v2.1.2.apk",
+    "https://download.495648.xyz/DerpiViewer/DerpiViewer_v2.1.2.apk"
   ],
   "dmversion": "2.3.4",
   "dmapkurl": [
@@ -20,22 +20,21 @@
     "https://download.495648.xyz/DerpibooruMoblie/DerpibooruMoblie_v2.3.4.apk"
   ],
   "dvmessage": [
-    "DerpiViewer v2.1.0 更新日志",
-    "• 接入图片互动功能，实现图片详细页的顶、踩、收藏的服务端操作",
-    "• 迷你信息栏补充统计数据",
-    "• 解决剧透遮罩会阻挡操作的问题",
-    "• 解决图片详细页到的翻译按钮无法点击的问题",
-    "• 接入登录 Cookie 持久化机制",
-    "• 增加登录凭据加密导入与导出功能",
-    "• 优化网页登录界面的顶部避让与登录成功检测",
-    "• 修复部分设备Android更新模块 TLS 证书验证失败",
-    "• 新增图片详情页快捷屏蔽标签",
-    "• 统一登录界面与搜索过滤器界面的 Anubis 验证环境",
-    "• 补齐图片互动操作的诊断日志与错误分类",
-    "• 在 Cookie 状态管理中添加「验证 Cookie 有效性」功能",
-    "• 修复首次搜索过滤器未初始化及登录状态切换后的过滤器不一致问题",
-    "• 修复图片详细页图片信息显示错乱问题",
-    "• 新增图片详细页大卡片调整高度功能"
+    "DerpiViewer v2.1.2 更新日志",
+    "• 修复本地过滤器API误报连接失败及屏蔽标签不生效问题",
+    "• 自定义过滤器页UI与操作逻辑全面优化",
+    "• 完善导入过滤器功能",
+    "• 修复视频加载后背景效果空白问题",
+    "• 修复视频页打开菜单时Liquid Glass失效",
+    "• 视频右侧互动岛接入服务器端互动",
+    "• 视频页下载接入全局统一下载逻辑",
+    "• 视频静音 / 取消静音状态机修复",
+    "• 图片详细页评论标题旁增加快速评论输入入口",
+    "• 修复验证完成后互动按钮永久处于处理中",
+    "• 修复评论输入翻译中的标点转义错误",
+    "• 优化视频历史封面加载速度",
+    "• 优化旧历史记录兼容性迁移",
+    "• 修复快捷导入丢失标签问题"
   ],
   "dmmessage": [
     "DerpibooruMoblie v2.3.4 更新日志",
