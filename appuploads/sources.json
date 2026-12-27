@@ -7,11 +7,11 @@
   "dynamicUrls": [
     "https://kerybotu.github.io/appuploads/dynamic_core.json"
   ],
-  "dvversion": "2.1.4",
+  "dvversion": "2.2.0",
   "dvapkurl": [
-    "https://kerybotu.github.io/appuploads/DerpiViewer_v2.1.4.apk",
-    "https://download.495666.xyz/DerpiViewer/DerpiViewer_v2.1.4.apk",
-    "https://download.495648.xyz/DerpiViewer/DerpiViewer_v2.1.4.apk"
+    "https://kerybotu.github.io/appuploads/DerpiViewer_v2.2.0.apk",
+    "https://download.495666.xyz/DerpiViewer/DerpiViewer_v2.2.0.apk",
+    "https://download.495648.xyz/DerpiViewer/DerpiViewer_v2.2.0.apk"
   ],
   "dmversion": "2.3.4",
   "dmapkurl": [
@@ -20,18 +20,21 @@
     "https://download.495648.xyz/DerpibooruMoblie/DerpibooruMoblie_v2.3.4.apk"
   ],
   "dvmessage": [
-    "DerpiViewer v2.1.4 更新日志",
-    "• 图片上传页UI重做",
-    "• 上传页新增发布预览+快速标签+外部来源链接",
-    "• 新增AI图片打标签（Gemini）",
-    "• 新增过滤器云端备份与二维码分享",
-    "• 本地过滤器统计功能修复",
-    "• 防社死选择器UI改造",
-    "• 新增已发布评论的编辑功能（仅限本人评论）",
-    "• 上传页警告弹窗视觉修复",
-    "• 新增剪贴板链接检测（默认关闭，需在设置手动开启）",
-    "• 新增图片ID直达",
-    "• 搜索页UI与标签联想排序修复"
+    "DerpiViewer v2.2.0 更新",
+    "• 新增快速IP初始化提升启动速度",
+    "• 新增通知系统（APP更新通知及Derpibooru站内通知）",
+    "• 新增消息中心评论回复",
+    "• 下载页图片启动内建离线预览",
+    "• 新增图片长按快捷菜单",
+    "• 云端收藏分页修复",
+    "• 新增消息操作增强功能",
+    "• 新增登录成功后弹窗选择过滤器来源",
+    "• 新增APP启动动画",
+    "• 重构图片详细页分享功能（支持链接、图片分享及图片复制）",
+    "• 论坛帖子界面完善并支持发帖和回帖",
+    "• 上传图片支持更多标签分类",
+    "• 统一替换所有举报相关图标",
+    "• Android 7 部分兼容性修复"
   ],
   "dmmessage": [
     "DerpibooruMoblie v2.3.4 更新日志",
